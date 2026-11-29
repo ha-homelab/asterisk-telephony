@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   scope:
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/change-scope.yml@2b33153fc4af480e0235da2f1e1a5c6f6568083f # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/change-scope.yml@07545885900bbf964a1e059cd8e8082f395cd146 # main
     with:
       force-full: false
   test:
